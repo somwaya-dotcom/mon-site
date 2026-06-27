@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archibat Conseil — Bureau de Consultation en Architecture Immobilière</title>
+  <meta name="description" content="Archibat Conseil — expertise en architecture immobilière, conception de projets, maîtrise d'œuvre et conseil patrimonial." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav role="navigation" aria-label="Navigation principale">
+    <a href="index.html" class="nav-logo" aria-label="Archibat Conseil — Accueil">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <polygon points="20,4 36,34 4,34" fill="none" stroke="#c9a96e" stroke-width="2.5" stroke-linejoin="round"/>
+        <line x1="20" y1="4" x2="20" y2="34" stroke="#c9a96e" stroke-width="1.5" opacity="0.5"/>
+        <line x1="12" y1="22" x2="28" y2="22" stroke="#c9a96e" stroke-width="1.5" opacity="0.5"/>
+      </svg>
+      ARCHI<span>BAT</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="a-propos.html">À Propos</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Bureau de Consultation en Architecture</p>
+        <h1 id="hero-heading">
+          Concevoir des espaces<br>qui <em>inspirent</em> et durent
+        </h1>
+        <p>
+          Archibat Conseil accompagne particuliers et promoteurs à chaque étape de leurs projets immobiliers — de la vision architecturale à la livraison clé en main.
+        </p>
+        <div class="btn-group">
+          <a href="services.html" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Nos services
+          </a>
+          <a href="contact.html" class="btn btn-outline">Prendre rendez-vous</a>
+        </div>
+      </div>
+
+      <div class="hero-illustration">
+        <img src="img/hero-building.svg" alt="Illustration de bâtiments modernes — Archibat Conseil" />
+      </div>
+    </div>
+
+    <div class="hero-stats" aria-label="Chiffres clés">
+      <div class="stat">
+        <div class="stat-number" data-target="18" data-suffix="ans">0ans</div>
+        <div class="stat-label">D'expérience</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number" data-target="340" data-suffix="+">0+</div>
+        <div class="stat-label">Projets livrés</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number" data-target="97" data-suffix="%">0%</div>
+        <div class="stat-label">Clients satisfaits</div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">Défiler</div>
+  </section>
+
+  <!-- SERVICES APERÇU -->
+  <section aria-labelledby="services-heading">
+    <p class="section-label reveal">Expertise</p>
+    <h2 class="section-title reveal reveal-delay-1" id="services-heading">
+      Ce que nous faisons<br>pour vous
+    </h2>
+    <p class="section-sub reveal reveal-delay-2">
+      Un accompagnement sur mesure à chaque étape de votre projet architectural et immobilier.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3>Consultation & Conseil</h3>
+        <p>Analyse de faisabilité, études préliminaires et orientation stratégique pour vos projets immobiliers.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21V12h6v9"/></svg>
+        </div>
+        <h3>Conception Architecturale</h3>
+        <p>Élaboration de plans, esquisses et permis de construire pour résidences, bureaux et bâtiments mixtes.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><rect x="9" y="14" width="6" height="6"/></svg>
+        </div>
+        <h3>Maîtrise d'Œuvre</h3>
+        <p>Pilotage complet du chantier : coordination des entreprises, respect des délais et contrôle qualité.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-4">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Gestion Patrimoniale</h3>
+        <p>Optimisation de votre patrimoine immobilier : valorisation, réhabilitation et stratégie d'investissement.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Expertise Réglementaire</h3>
+        <p>Veille juridique, conformité aux normes de construction et assistance pour les démarches administratives.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        </div>
+        <h3>Design Intérieur</h3>
+        <p>Conception d'intérieurs fonctionnels et esthétiques : aménagement, matériaux, lumière et ambiance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process-section" aria-labelledby="process-heading">
+    <p class="section-label reveal" style="color: rgba(201,169,110,0.8);">Notre approche</p>
+    <h2 class="section-title reveal reveal-delay-1" id="process-heading">Comment nous travaillons</h2>
+    <p class="section-sub reveal reveal-delay-2">Une méthode structurée pour des résultats à la hauteur de vos ambitions.</p>
+
+    <div class="process-steps">
+      <div class="process-step reveal reveal-delay-1">
+        <div class="step-dot" aria-hidden="true"></div>
+        <p class="step-num">01 — Découverte</p>
+        <h4>Rencontre initiale</h4>
+        <p>Écoute de vos besoins, de vos contraintes et de vos ambitions pour définir ensemble la vision du projet.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="step-dot" aria-hidden="true"></div>
+        <p class="step-num">02 — Analyse</p>
+        <h4>Étude de faisabilité</h4>
+        <p>Examen des contraintes techniques, réglementaires et budgétaires. Recommandations personnalisées.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="step-dot" aria-hidden="true"></div>
+        <p class="step-num">03 — Conception</p>
+        <h4>Plans & esquisses</h4>
+        <p>Élaboration des plans, maquettes 3D et dossiers de permis pour concrétiser votre vision.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-4">
+        <div class="step-dot" aria-hidden="true"></div>
+        <p class="step-num">04 — Réalisation</p>
+        <h4>Suivi de chantier</h4>
+        <p>Coordination des intervenants, contrôle qualité et respect des délais jusqu'à la livraison finale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <h2>Votre projet mérite une expertise à sa hauteur.</h2>
+    <a href="contact.html" class="btn-dark">
+      Démarrer un projet
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo" style="color:#fff">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:28px;height:28px" aria-hidden="true">
+            <polygon points="20,4 36,34 4,34" fill="none" stroke="#c9a96e" stroke-width="2.5" stroke-linejoin="round"/>
+            <line x1="20" y1="4" x2="20" y2="34" stroke="#c9a96e" stroke-width="1.5" opacity="0.5"/>
+            <line x1="12" y1="22" x2="28" y2="22" stroke="#c9a96e" stroke-width="1.5" opacity="0.5"/>
+          </svg>
+          ARCHI<span>BAT</span>
+        </div>
+        <p>Bureau de consultation en architecture immobilière, alliant rigueur technique et sens de l'esthétique depuis 2006.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="a-propos.html">À Propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Consultation</a></li>
+          <li><a href="services.html">Conception</a></li>
+          <li><a href="services.html">Maîtrise d'œuvre</a></li>
+          <li><a href="services.html">Gestion patrimoniale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@archibat.fr">contact@archibat.fr</a></li>
+          <li><a href="tel:+33155001234">+33 (0)1 55 00 12 34</a></li>
+          <li><a href="#">14 rue de la Paix, Paris 2e</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 <span>Archibat Conseil</span>. Tous droits réservés.</p>
+      <p>Conception &amp; développement — Site vitrine</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

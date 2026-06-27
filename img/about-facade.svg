@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" fill="none">
+  <defs>
+    <pattern id="grd" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0L0 0 0 40" fill="none" stroke="#c9a96e" stroke-width="0.3"/>
+    </pattern>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- grid bg -->
+  <rect width="480" height="600" fill="url(#grd)" opacity="0.15"/>
+
+  <!-- ——— BUILDING BODY ——— -->
+  <!-- Main facade -->
+  <rect x="80" y="70" width="320" height="460" fill="#1e2033" stroke="#c9a96e" stroke-width="1.4"/>
+
+  <!-- Penthouse setback -->
+  <rect x="110" y="38" width="260" height="34" fill="#252740" stroke="#c9a96e" stroke-width="1.1"/>
+
+  <!-- Roof crown bar -->
+  <rect x="80"  y="68" width="320" height="8"  fill="#c9a96e" opacity="0.55"/>
+  <rect x="110" y="36" width="260" height="4"  fill="#c9a96e" opacity="0.4"/>
+
+  <!-- Rooftop details -->
+  <rect x="170" y="14" width="140" height="24" fill="#1e2033" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="205" y="0"  width="70"  height="16" fill="#1e2033" stroke="#c9a96e" stroke-width="0.8"/>
+  <!-- Antenna mast -->
+  <line x1="240" y1="0"   x2="240" y2="-30" stroke="#c9a96e" stroke-width="2" opacity="0.85"/>
+  <circle cx="240" cy="-35" r="5" fill="#c9a96e" opacity="0.9" filter="url(#glow2)"/>
+  <!-- Small satellite dishes -->
+  <ellipse cx="180" cy="38" rx="10" ry="5" stroke="#c9a96e" stroke-width="0.7" opacity="0.5"/>
+  <ellipse cx="300" cy="38" rx="10" ry="5" stroke="#c9a96e" stroke-width="0.7" opacity="0.5"/>
+
+  <!-- ——— FLOOR DIVISION LINES ——— -->
+  <!-- 5 floors of equal height: 460/5 = 92px each -->
+  <line x1="80"  y1="162" x2="400" y2="162" stroke="#c9a96e" stroke-width="0.7" opacity="0.25"/>
+  <line x1="80"  y1="254" x2="400" y2="254" stroke="#c9a96e" stroke-width="0.7" opacity="0.25"/>
+  <line x1="80"  y1="346" x2="400" y2="346" stroke="#c9a96e" stroke-width="0.7" opacity="0.25"/>
+  <line x1="80"  y1="438" x2="400" y2="438" stroke="#c9a96e" stroke-width="0.7" opacity="0.25"/>
+  <!-- Ground floor line -->
+  <line x1="80"  y1="438" x2="400" y2="438" stroke="#c9a96e" stroke-width="1"   opacity="0.4"/>
+
+  <!-- ——— WINDOWS — Floors 1-4 (4 cols × 4 rows) ——— -->
+  <!-- window w=52, h=54 — x: 94,160,266,322 — dy=92px — first row y=83 -->
+  <!-- Col x positions: 94, 162, 230, 298 (gap=68) -->
+  <!-- Row y positions: 83, 175, 267, 359 (gap=92) -->
+
+  <!-- Row 1 (top floor) y=83 -->
+  <rect x="96"  y="84" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="164" y="84" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="232" y="84" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="300" y="84" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <!-- Window inner reflection lines -->
+  <line x1="118" y1="84" x2="118" y2="140" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="186" y1="84" x2="186" y2="140" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="254" y1="84" x2="254" y2="140" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="322" y1="84" x2="322" y2="140" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+
+  <!-- Row 2 y=176 -->
+  <rect x="96"  y="176" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="164" y="176" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="232" y="176" width="52" height="56" rx="1" fill="#c9a96e"  opacity="0.55" filter="url(#glow2)"/>
+  <rect x="300" y="176" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <line x1="118" y1="176" x2="118" y2="232" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="186" y1="176" x2="186" y2="232" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="322" y1="176" x2="322" y2="232" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+
+  <!-- Row 3 y=268 -->
+  <rect x="96"  y="268" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="164" y="268" width="52" height="56" rx="1" fill="#c9a96e"  opacity="0.5"  filter="url(#glow2)"/>
+  <rect x="232" y="268" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="300" y="268" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <line x1="118" y1="268" x2="118" y2="324" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="254" y1="268" x2="254" y2="324" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="322" y1="268" x2="322" y2="324" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+
+  <!-- Row 4 y=360 -->
+  <rect x="96"  y="360" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="164" y="360" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="232" y="360" width="52" height="56" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="300" y="360" width="52" height="56" rx="1" fill="#c9a96e"  opacity="0.6"  filter="url(#glow2)"/>
+  <line x1="118" y1="360" x2="118" y2="416" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="186" y1="360" x2="186" y2="416" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+  <line x1="254" y1="360" x2="254" y2="416" stroke="#c9a96e" stroke-width="0.4" opacity="0.3"/>
+
+  <!-- ——— GROUND FLOOR ENTRANCE ——— -->
+  <!-- side shops / openings -->
+  <rect x="84"  y="444" width="72" height="82" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <rect x="324" y="444" width="72" height="82" rx="1" fill="#161d30" stroke="#c9a96e" stroke-width="0.9"/>
+  <!-- main entrance portal -->
+  <rect x="174" y="444" width="132" height="86" rx="2" fill="#161d30" stroke="#c9a96e" stroke-width="1.2"/>
+  <!-- double door -->
+  <rect x="192" y="498" width="44" height="32" rx="1" fill="none" stroke="#c9a96e" stroke-width="0.9" opacity="0.7"/>
+  <rect x="244" y="498" width="44" height="32" rx="1" fill="none" stroke="#c9a96e" stroke-width="0.9" opacity="0.7"/>
+  <!-- door handle -->
+  <line x1="234" y1="514" x2="238" y2="514" stroke="#c9a96e" stroke-width="1.2"/>
+  <line x1="242" y1="514" x2="246" y2="514" stroke="#c9a96e" stroke-width="1.2"/>
+  <!-- entrance arch -->
+  <path d="M174 444 Q240 416 306 444" stroke="#c9a96e" stroke-width="1" fill="none" opacity="0.4"/>
+  <!-- entrance sign bar -->
+  <rect x="184" y="453" width="112" height="14" rx="1" fill="#c9a96e" opacity="0.12" stroke="#c9a96e" stroke-width="0.6"/>
+
+  <!-- Steps -->
+  <rect x="162" y="530" width="156" height="6"  rx="1" fill="#c9a96e" opacity="0.25"/>
+  <rect x="154" y="536" width="172" height="6"  rx="1" fill="#c9a96e" opacity="0.18"/>
+  <rect x="146" y="542" width="188" height="6"  rx="1" fill="#c9a96e" opacity="0.12"/>
+
+  <!-- Ground baseline -->
+  <line x1="60" y1="548" x2="420" y2="548" stroke="#c9a96e" stroke-width="1.2" opacity="0.4"/>
+
+  <!-- ——— FLOOR LEVEL ANNOTATIONS (left side) ——— -->
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.45" x="62" y="144">R+4</text>
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.45" x="62" y="236">R+3</text>
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.45" x="62" y="328">R+2</text>
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.45" x="62" y="420">R+1</text>
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.45" x="62" y="498">RDC</text>
+  <!-- tick marks -->
+  <line x1="78" y1="140" x2="80" y2="140" stroke="#c9a96e" stroke-width="0.7" opacity="0.4"/>
+  <line x1="78" y1="232" x2="80" y2="232" stroke="#c9a96e" stroke-width="0.7" opacity="0.4"/>
+  <line x1="78" y1="324" x2="80" y2="324" stroke="#c9a96e" stroke-width="0.7" opacity="0.4"/>
+  <line x1="78" y1="416" x2="80" y2="416" stroke="#c9a96e" stroke-width="0.7" opacity="0.4"/>
+
+  <!-- ——— VERTICAL STRUCTURAL PILASTERS ——— -->
+  <rect x="80"  y="70" width="8" height="460" fill="#c9a96e" opacity="0.07"/>
+  <rect x="392" y="70" width="8" height="460" fill="#c9a96e" opacity="0.07"/>
+  <rect x="156" y="70" width="6" height="460" fill="#c9a96e" opacity="0.05"/>
+  <rect x="226" y="70" width="6" height="460" fill="#c9a96e" opacity="0.05"/>
+  <rect x="296" y="70" width="6" height="460" fill="#c9a96e" opacity="0.05"/>
+
+  <!-- ——— DIMENSION ANNOTATION (bottom) ——— -->
+  <line x1="80"  y1="568" x2="400" y2="568" stroke="#c9a96e" stroke-width="0.5" stroke-dasharray="4 3" opacity="0.3"/>
+  <line x1="80"  y1="563" x2="80"  y2="573" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <line x1="400" y1="563" x2="400" y2="573" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <text font-family="monospace" font-size="8" fill="#c9a96e" opacity="0.3" x="218" y="582">24.00 m</text>
+
+  <!-- ——— DECORATIVE GEOMETRIC ELEMENTS ——— -->
+  <!-- Corner bracket top-right -->
+  <path d="M418 60 L448 60 L448 90" stroke="#c9a96e" stroke-width="0.8" opacity="0.2"/>
+  <!-- Corner bracket bottom-left -->
+  <path d="M62 538 L32 538 L32 508" stroke="#c9a96e" stroke-width="0.8" opacity="0.2"/>
+  <!-- Compass rose top right -->
+  <circle cx="448" cy="120" r="14" stroke="#c9a96e" stroke-width="0.6" opacity="0.2"/>
+  <line x1="448" y1="106" x2="448" y2="134" stroke="#c9a96e" stroke-width="0.6" opacity="0.25"/>
+  <line x1="434" y1="120" x2="462" y2="120" stroke="#c9a96e" stroke-width="0.6" opacity="0.25"/>
+  <polygon points="448,106 444,116 452,116" fill="#c9a96e" opacity="0.35"/>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.3" x="445" y="104">N</text>
+</svg>

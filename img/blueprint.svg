@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" fill="none">
+  <defs>
+    <pattern id="bp-grid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0L0 0 0 20" fill="none" stroke="rgba(201,169,110,0.12)" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="bp-grid-major" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0L0 0 0 80" fill="none" stroke="rgba(201,169,110,0.22)" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="820" height="380" fill="#0d1020"/>
+  <rect width="820" height="380" fill="url(#bp-grid)"/>
+  <rect width="820" height="380" fill="url(#bp-grid-major)"/>
+
+  <!-- ——— TITLE BLOCK (top-left) ——— -->
+  <rect x="20" y="16" width="200" height="28" rx="1" fill="none" stroke="#c9a96e" stroke-width="0.7" opacity="0.4"/>
+  <text font-family="monospace" font-size="8" fill="#c9a96e" opacity="0.5" x="28" y="26">ARCHIBAT CONSEIL</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="28" y="38">PLAN D'ARCHITECTURE — RDC — ÉCHELLE 1:100</text>
+
+  <!-- ——— OUTER BUILDING WALLS ——— -->
+  <rect x="40" y="56" width="580" height="300" fill="rgba(30,32,51,0.6)" stroke="#c9a96e" stroke-width="2.5"/>
+
+  <!-- Wall thickness indicator (double line) -->
+  <rect x="46" y="62" width="568" height="288" fill="none" stroke="#c9a96e" stroke-width="0.6" opacity="0.25"/>
+
+  <!-- ——— INTERNAL WALLS ——— -->
+  <!-- Horizontal divider 1 (splits vertically ~y=196) -->
+  <line x1="40"  y1="196" x2="380" y2="196" stroke="#c9a96e" stroke-width="2" opacity="0.8"/>
+  <!-- Horizontal divider 2 (right zone) -->
+  <line x1="380" y1="196" x2="620" y2="196" stroke="#c9a96e" stroke-width="2" opacity="0.8"/>
+  <!-- Vertical main spine -->
+  <line x1="230" y1="56"  x2="230" y2="356" stroke="#c9a96e" stroke-width="2" opacity="0.8"/>
+  <!-- Vertical sub-wall left zone -->
+  <line x1="140" y1="196" x2="140" y2="356" stroke="#c9a96e" stroke-width="1.5" opacity="0.7"/>
+  <!-- Vertical right zone -->
+  <line x1="380" y1="56"  x2="380" y2="356" stroke="#c9a96e" stroke-width="2" opacity="0.8"/>
+  <!-- Right sub-walls -->
+  <line x1="500" y1="56"  x2="500" y2="196" stroke="#c9a96e" stroke-width="1.5" opacity="0.7"/>
+  <line x1="500" y1="196" x2="500" y2="356" stroke="#c9a96e" stroke-width="1.5" opacity="0.7"/>
+  <!-- Top horizontal sub-wall -->
+  <line x1="40"  y1="130" x2="230" y2="130" stroke="#c9a96e" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- ——— DOOR OPENINGS (arc symbols) ——— -->
+  <!-- Door 1: left corridor entry -->
+  <path d="M230 196 Q250 196 250 216" stroke="#c9a96e" stroke-width="0.8" opacity="0.5" stroke-dasharray="2 2"/>
+  <line x1="230" y1="196" x2="230" y2="216" stroke="#c9a96e" stroke-width="0.5" opacity="0.5"/>
+  <!-- Door 2: office entry -->
+  <path d="M380 130 Q400 130 400 150" stroke="#c9a96e" stroke-width="0.8" opacity="0.5" stroke-dasharray="2 2"/>
+  <line x1="380" y1="130" x2="380" y2="150" stroke="#c9a96e" stroke-width="0.5" opacity="0.5"/>
+  <!-- Door 3: conference room -->
+  <path d="M500 100 Q500 120 480 120" stroke="#c9a96e" stroke-width="0.8" opacity="0.5" stroke-dasharray="2 2"/>
+  <line x1="500" y1="100" x2="480" y2="100" stroke="#c9a96e" stroke-width="0.5" opacity="0.5"/>
+  <!-- Door 4: back room -->
+  <path d="M140 280 Q160 280 160 300" stroke="#c9a96e" stroke-width="0.8" opacity="0.5" stroke-dasharray="2 2"/>
+  <line x1="140" y1="280" x2="140" y2="300" stroke="#c9a96e" stroke-width="0.5" opacity="0.5"/>
+  <!-- Main entrance door -->
+  <path d="M110 356 Q110 336 130 336" stroke="#c9a96e" stroke-width="0.9" opacity="0.6" stroke-dasharray="2 2"/>
+  <line x1="110" y1="356" x2="130" y2="356" stroke="#c9a96e" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- ——— WINDOW OPENINGS (dashed lines on outer walls) ——— -->
+  <!-- Top wall windows -->
+  <line x1="70"  y1="56" x2="110" y2="56" stroke="#c9a96e" stroke-width="2.5" opacity="0.0"/>
+  <line x1="72"  y1="56" x2="108" y2="56" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+  <line x1="262" y1="56" x2="340" y2="56" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+  <line x1="412" y1="56" x2="490" y2="56" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+  <line x1="532" y1="56" x2="608" y2="56" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+  <!-- Right wall windows -->
+  <line x1="620" y1="90"  x2="620" y2="150" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+  <line x1="620" y1="220" x2="620" y2="300" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+  <!-- Left wall windows -->
+  <line x1="40" y1="90"  x2="40" y2="150" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+  <line x1="40" y1="240" x2="40" y2="310" stroke="#fff" stroke-width="2.5" opacity="0.15"/>
+
+  <!-- ——— ROOM LABELS ——— -->
+  <!-- Reception -->
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.6" x="88" y="106">RÉCEPTION</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="98" y="118">45 m²</text>
+  <!-- Open space bureau -->
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.6" x="280" y="120">BUREAU OPEN SPACE</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="310" y="132">120 m²</text>
+  <!-- Salle de réunion -->
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.6" x="416" y="120">SALLE DE RÉUNION</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="438" y="132">60 m²</text>
+  <!-- Salle de réunion 2 -->
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.6" x="524" y="260">ARCHIVES</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="530" y="272">38 m²</text>
+  <!-- WC / Sanitaires -->
+  <text font-family="monospace" font-size="8" fill="#c9a96e" opacity="0.55" x="56"  y="250">SANITAIRES</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="64"  y="262">18 m²</text>
+  <!-- Bureau direction -->
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.6" x="168" y="250">DIRECTION</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="174" y="262">52 m²</text>
+  <!-- Couloir -->
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.4" x="60"  y="186">COULOIR</text>
+  <!-- Bureau clients -->
+  <text font-family="monospace" font-size="9" fill="#c9a96e" opacity="0.6" x="390" y="280">ESPACE CLIENT</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="410" y="292">72 m²</text>
+
+  <!-- ——— FURNITURE SYMBOLS ——— -->
+  <!-- Reception desk (L-shaped) -->
+  <rect x="68"  y="80"  width="60" height="18" rx="1" stroke="#c9a96e" stroke-width="0.8" opacity="0.4"/>
+  <rect x="68"  y="80"  width="18" height="36" rx="1" stroke="#c9a96e" stroke-width="0.8" opacity="0.4"/>
+  <!-- Conference table (oval) -->
+  <ellipse cx="460" cy="150" rx="50" ry="22" stroke="#c9a96e" stroke-width="0.8" opacity="0.35"/>
+  <!-- Chair symbols around table -->
+  <rect x="412" y="144" width="8"  height="12" rx="1" stroke="#c9a96e" stroke-width="0.6" opacity="0.3"/>
+  <rect x="436" y="128" width="12" height="8"  rx="1" stroke="#c9a96e" stroke-width="0.6" opacity="0.3"/>
+  <rect x="462" y="128" width="12" height="8"  rx="1" stroke="#c9a96e" stroke-width="0.6" opacity="0.3"/>
+  <rect x="488" y="128" width="12" height="8"  rx="1" stroke="#c9a96e" stroke-width="0.6" opacity="0.3"/>
+  <rect x="496" y="144" width="8"  height="12" rx="1" stroke="#c9a96e" stroke-width="0.6" opacity="0.3"/>
+  <!-- Open space desks -->
+  <rect x="248" y="80"  width="40" height="22" rx="1" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <rect x="300" y="80"  width="40" height="22" rx="1" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <rect x="248" y="110" width="40" height="22" rx="1" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <rect x="300" y="110" width="40" height="22" rx="1" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <!-- Direction desk -->
+  <rect x="172" y="218" width="54" height="28" rx="1" stroke="#c9a96e" stroke-width="0.7" opacity="0.35"/>
+  <!-- Client space chairs -->
+  <rect x="400" y="232" width="32" height="18" rx="2" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <rect x="444" y="232" width="32" height="18" rx="2" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <rect x="400" y="260" width="32" height="18" rx="2" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <rect x="444" y="260" width="32" height="18" rx="2" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <!-- Low table -->
+  <rect x="412" y="252" width="52" height="6"  rx="1" stroke="#c9a96e" stroke-width="0.6" opacity="0.25"/>
+
+  <!-- ——— STAIRCASE SYMBOL ——— -->
+  <rect x="570" y="196" width="46" height="80" stroke="#c9a96e" stroke-width="0.9" opacity="0.5"/>
+  <line x1="570" y1="204" x2="616" y2="204" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <line x1="570" y1="212" x2="616" y2="212" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <line x1="570" y1="220" x2="616" y2="220" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <line x1="570" y1="228" x2="616" y2="228" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <line x1="570" y1="236" x2="616" y2="236" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <line x1="570" y1="244" x2="616" y2="244" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <line x1="570" y1="252" x2="616" y2="252" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <line x1="570" y1="260" x2="616" y2="260" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.4" x="579" y="290">ESCALIER</text>
+  <!-- Arrow direction -->
+  <line x1="593" y1="271" x2="593" y2="260" stroke="#c9a96e" stroke-width="0.8" opacity="0.5"/>
+  <polygon points="593,256 589,264 597,264" fill="#c9a96e" opacity="0.4"/>
+
+  <!-- ——— COMPASS ROSE ——— -->
+  <g transform="translate(748, 60)">
+    <circle r="24" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+    <circle r="4"  fill="#c9a96e" opacity="0.2"/>
+    <line x1="0" y1="-24" x2="0"  y2="24"  stroke="#c9a96e" stroke-width="0.6" opacity="0.4"/>
+    <line x1="-24" y1="0" x2="24" y2="0"   stroke="#c9a96e" stroke-width="0.6" opacity="0.4"/>
+    <line x1="-17" y1="-17" x2="17" y2="17" stroke="#c9a96e" stroke-width="0.4" opacity="0.2"/>
+    <line x1="17" y1="-17" x2="-17" y2="17" stroke="#c9a96e" stroke-width="0.4" opacity="0.2"/>
+    <!-- North arrow -->
+    <polygon points="0,-24 -5,-10 5,-10" fill="#c9a96e" opacity="0.7"/>
+    <polygon points="0,24  -5,10  5,10"  fill="#c9a96e" opacity="0.25"/>
+    <text font-family="monospace" font-size="8" fill="#c9a96e" opacity="0.6" x="-4" y="-28">N</text>
+  </g>
+
+  <!-- ——— SCALE BAR ——— -->
+  <g transform="translate(680, 340)">
+    <rect x="0"  y="0" width="20" height="6" fill="#c9a96e" opacity="0.5"/>
+    <rect x="20" y="0" width="20" height="6" fill="none" stroke="#c9a96e" stroke-width="0.7" opacity="0.5"/>
+    <rect x="40" y="0" width="20" height="6" fill="#c9a96e" opacity="0.5"/>
+    <rect x="60" y="0" width="20" height="6" fill="none" stroke="#c9a96e" stroke-width="0.7" opacity="0.5"/>
+    <text font-family="monospace" font-size="6.5" fill="#c9a96e" opacity="0.4" x="0"  y="16">0</text>
+    <text font-family="monospace" font-size="6.5" fill="#c9a96e" opacity="0.4" x="36" y="16">5 m</text>
+    <text font-family="monospace" font-size="6.5" fill="#c9a96e" opacity="0.4" x="72" y="16">10 m</text>
+    <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.35" x="16" y="-5">ÉCHELLE 1:100</text>
+  </g>
+
+  <!-- ——— TITLE BLOCK (bottom-right) ——— -->
+  <rect x="648" y="168" width="152" height="88" rx="1" stroke="#c9a96e" stroke-width="0.7" opacity="0.3"/>
+  <line x1="648" y1="184" x2="800" y2="184" stroke="#c9a96e" stroke-width="0.5" opacity="0.25"/>
+  <line x1="648" y1="216" x2="800" y2="216" stroke="#c9a96e" stroke-width="0.5" opacity="0.25"/>
+  <line x1="648" y1="240" x2="800" y2="240" stroke="#c9a96e" stroke-width="0.5" opacity="0.25"/>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.55" x="660" y="179">PROJET</text>
+  <text font-family="monospace" font-size="8" fill="#c9a96e" opacity="0.7" x="660" y="208">Siège Social ARCHIBAT</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.5" x="660" y="233">14 rue de la Paix, Paris 2e</text>
+  <text font-family="monospace" font-size="7" fill="#c9a96e" opacity="0.45" x="660" y="252">DOSSIER: PC-2024-001</text>
+
+  <!-- ——— BORDER FRAME ——— -->
+  <rect x="8" y="8" width="804" height="364" stroke="#c9a96e" stroke-width="0.7" opacity="0.2"/>
+  <rect x="2" y="2" width="816" height="376" stroke="#c9a96e" stroke-width="0.4" opacity="0.1"/>
+</svg>
